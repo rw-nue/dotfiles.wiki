@@ -16,3 +16,8 @@ sudo  make prefix=/usr/local all;
 sudo  make prefix=/usr/local install;
 git --version;
 ```
+
+# install tig
+```bash
+cd /tmp;git clone http://github.com/jonas/tig;cd tig;make;make install;
+```
